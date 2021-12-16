@@ -17,4 +17,14 @@
 * * Home and away teams require separate joins to intermediate tables
 * * Starting pitcher requires separate join to intermediate table
 
+# Features - “strategy”
+* Arrogance - I started by trying to take a completely uneducated approach operating under the assumption that I might be able to come up with something unique
+* Based on a tip from a knowledgeable party (dafrenchyman) I focused on starting pitcher and ignored the rest
+* Based off of my memory of a scene in moneybag I grouped batters by team and included no individual level detail
+* I initially included metrics for home and away teams individually
+* Eventually I combined home and away metrics into difference metrics which you'll see in the final models with "diff" in the feature name
+
+
+
+
 
