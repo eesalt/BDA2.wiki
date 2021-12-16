@@ -75,4 +75,7 @@
 * * Also supposedly a good predictor of future performance according to some shady blog I found - why not try it out?
 * * 13 * home runs + 3 * (walks allowed + hit by pitch) - 2 * strikeouts / outs played 
 * * I substituted outs played for innings played
+* I settled on a comparison between home and away for the starting pitcher but I also looked at home and away individually
+
+
 
