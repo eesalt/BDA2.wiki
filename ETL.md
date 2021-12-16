@@ -9,18 +9,18 @@ The data was loaded into python using SQLAlchemy
 
 ## Pitching stats
 * Rolling games table with self join on game
-** Pulls game_id, prior_game_id for all games in last x days
+* * Pulls game_id, prior_game_id for all games in last x days
 * Pitcher_counts_rolling table
-** Self join with pitcher_counts
-** Sums metrics from pitcher counts by game_id and pitcher
-** Built on rolling games table
+* * Self join with pitcher_counts
+* * Sums metrics from pitcher counts by game_id and pitcher
+* * Built on rolling games table
 
 ## Batting stats
 * Batter_counts_consolidated table
-** Summed selected metrics grouped by game and team (more on this later)
+* * Summed selected metrics grouped by game and team (more on this later)
 * Batter_counts_rolling table
-** Sums metrics grouped by game and team again
-** Also built on rolling games table
+* * Sums metrics grouped by game and team again
+* * Also built on rolling games table
 
 ## Metrics are joined together using one giant, hideous view
 * Speed is a problem
