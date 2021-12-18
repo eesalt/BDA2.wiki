@@ -34,4 +34,8 @@
   * False Negative: 35.2%
   * Specificity: 46.7%
 
+* But wait!
+  * you won't see this model in my final
+  * I realized that by testing on 2010 using training data from 2011 I introduced target leakage into my result since I'm using rolling metrics
+  * I removed this and trained on pre 2012 and tested on 2012 and the model result dropped back down
 
