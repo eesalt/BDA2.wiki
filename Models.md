@@ -39,3 +39,5 @@
   * I realized that by testing on 2010 using training data from 2011 I introduced target leakage into my result since I'm using rolling metrics
   * I removed this and trained on pre 2012 and tested on 2012 and the model result dropped back down
 
+* Random Forest accuracy improved to 54%, not as good as the target leakage model but better than where I started
+
