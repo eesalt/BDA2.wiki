@@ -49,19 +49,22 @@
 # More features - some a bit better
 * I finally gave up on trying to make my own features and I began looking to the inter webs for help
 * (Hits - field errors) / at bats (earned hits)
-* * I tried this rolling for the last 100, 25, 10 days
+* * I tried this rolling for the last 200, 100, 25, 15, 10 days
 * * I tried this for home and away separately. I then combined them by taking the difference
 * Earned hits vs allowed hits
 * * Similar to the above but I included hits allowed
-* * I tried this rolling for the last 100, 25, 10 days
+* * I tried this rolling for the last 200, 100, 25, 15, 10 days
 * * I tried this for home and away separately. I then combined them by taking the difference
 * Doubles per plate appearance
-* * I tried this rolling for the last 100, 25, 10 days
+* * I tried this rolling for the last 200, 100, 25, 15, 10 days
 * * I tried this for home and away separately. I then combined them by taking the difference
 
 # Despair and attempts at improvement
-* I compared 25 day rolling with 100 day rolling
+* I changed all my pitcher stats to divide by either outs or innings played to make direct comparisons more accurate
+* I compared 10, 15, 25, 100 day rolling with 200 day rolling for all features
 * I eventually settled on a 10 day rolling
+* Due to my design the rolling period applies to all features
+* It runs the quickest and is also the most accurate
 * I removed squared metrics comparing the difference between home and away. This was removing the sign (positive or negative) of the number which indicated whether it skewed home or away and thus made it useless. I had tried squaring many metrics and removed all the squaring, even for the temperature metrics where it theoretically could have remained
 * I paired down the features using the correlation, diff with mean of response, feature importance, etc.
 * Unfortunately, my models still stink - it turns out this gambling thing is tough
