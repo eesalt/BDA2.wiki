@@ -6,7 +6,7 @@ Welcome to the final project Wiki!
 * It loads it into MariaDB
 * creates features
 * explores those features using
- * Correlation
- * Difference with mean of response (weighted and unweighted)
- * Feature importance
+  * Correlation
+  * Difference with mean of response (weighted and unweighted)
+  * Feature importance
 * builds models with the goal of predicting whether the home team will win or not 
